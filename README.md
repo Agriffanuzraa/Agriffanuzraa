@@ -11,7 +11,7 @@ I build systems where **physical devices meet software**: sensors and actuators,
 - **IoT & embedded:** ESP32, ESP8266, Arduino, Raspberry Pi, PLC, MQTT, Mini PC
 - **Instrumentation:** sensors and transducers, data acquisition, calibration, signal checks with an oscilloscope
 - **Software & data:** Python, C++, JavaScript, PHP, SQL (MySQL/MariaDB), REST APIs, Postman
-- **Automation:** n8n, Node-RED, webhooks, Docker, Linux/WSL, LLM-based agents (RAG)
+- **Automation:** n8n, Node-RED, webhooks, Linux/WSL, LLM-based agents (RAG)
 
 Currently at **Smartven** (smart vending machines), working across machine troubleshooting, the vending database and logs, CMS integration, and internal automation.
 
