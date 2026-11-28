@@ -8,7 +8,7 @@ I build systems where **physical devices into software**: sensors and actuators,
 
 ### 🔧 What I work on
 
-- **IoT & embedded:** ESP32, ESP8266, Arduino, Raspberry Pi, PLC, MQTT
+- **IoT & embedded:** ESP32, ESP8266, Arduino, Raspberry Pi, PLC, MQTT, Mini PC, Android
 - **Instrumentation:** sensors and transducers, data acquisition, calibration, signal checks with an oscilloscope
 - **Software & data:** Python, C++, JavaScript, PHP, SQL (MySQL/MariaDB), REST APIs
 - **Automation:** n8n, Node-RED, webhooks, Docker, Linux/WSL, LLM-based agents (RAG)
